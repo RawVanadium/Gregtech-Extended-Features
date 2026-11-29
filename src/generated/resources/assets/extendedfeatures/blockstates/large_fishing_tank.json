@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "extendedfeatures:block/machine/large_fishing_tank",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "extendedfeatures:block/machine/large_fishing_tank"
+    },
+    "facing=south": {
+      "model": "extendedfeatures:block/machine/large_fishing_tank",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "extendedfeatures:block/machine/large_fishing_tank",
+      "y": 270
+    }
+  }
+}

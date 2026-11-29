@@ -2082,7 +2082,7 @@
     }
   ],
   "loader": "gtceu:machine",
-  "machine": "extendedfeatures:large_fisher",
+  "machine": "extendedfeatures:large_fishing_tank",
   "texture_overrides": {
     "all": "gtceu:block/casings/gcym/watertight_casing"
   },
