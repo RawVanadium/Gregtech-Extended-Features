@@ -570,7 +570,7 @@ public class Multiblocks {
     static {
         if (MultiblocksConfig.Fisher || GTCEu.isDataGen()) {
             FISHER = ExtendedFeaturesRegister
-                    .multiblock("large_fisher", WorkableElectricMultiblockMachine::new)
+                    .multiblock("large_fishing_tank", WorkableElectricMultiblockMachine::new)
                     .rotationState(RotationState.NON_Y_AXIS)
                     .tooltips(Tooltips.LargeFisher)
                     .recipeType(RecipeTypes.FISHER)

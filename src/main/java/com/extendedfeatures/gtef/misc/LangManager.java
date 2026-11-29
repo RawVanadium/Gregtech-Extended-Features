@@ -27,7 +27,7 @@ public class LangManager {
         replace(provider, "block.extendedfeatures.large_gas_collector", "Large Gas Collector [LGC]");
         replace(provider, "block.extendedfeatures.matrix_data_relay", "Matrix Data Relay [MDR]");
         replace(provider, "block.extendedfeatures.power_transformer", "Power Transformer [PT]");
-        replace(provider, "block.extendedfeatures.large_fisher", "Large Fisher Tank [LFT]");
+        replace(provider, "block.extendedfeatures.large_fishing_tank", "Large Fishing Tank [LFT]");
         replace(provider, "block.extendedfeatures.dual_oversized_computer_array", "Dual Oversized Computer Array [DOCA]");
 
         // Expanded Data Hatches
