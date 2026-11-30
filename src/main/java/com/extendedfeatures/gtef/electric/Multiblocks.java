@@ -51,8 +51,7 @@ public class Multiblocks {
                     .recipeModifiers(
                             GTRecipeModifiers.OC_PERFECT,
                             GTRecipeModifiers.BATCH_MODE,
-                            GTRecipeModifiers::ebfOverclock,
-                            ExtendedModifiers.SCALLING_PARALLELS(4, 32, 1, 0.5)
+                            GTRecipeModifiers::ebfOverclock
                     )
                     .appearanceBlock(GTBlocks.CASING_TUNGSTENSTEEL_ROBUST)
                     .pattern(definition -> FactoryBlockPattern.start()
