@@ -8,7 +8,6 @@ import com.extendedfeatures.gtef.misc.*;
 import com.extendedfeatures.client.internal.logic.multiblock.ExpandedAssemblyLine;
 import com.extendedfeatures.client.internal.logic.multiblock.MatrixDataRelay;
 
-import com.extendedfeatures.gtef.modifiers.ExtendedModifiers;
 import com.gregtechceu.gtceu.GTCEu;
 import com.gregtechceu.gtceu.api.data.RotationState;
 import com.gregtechceu.gtceu.api.machine.multiblock.CoilWorkableElectricMultiblockMachine;
@@ -42,7 +41,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.RobustAlloyMaterializer || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isRobustAlloyMaterializerEnabled || GTCEu.isDataGen()) {
             ROBUST_ALLOY_MATERIALIZER = ExtendedFeaturesRegister
                     .multiblock("robust_alloy_materializer", CoilWorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.RobustAlloyMaterializer)
@@ -94,7 +93,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.LargeCrackingMachine || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isLargeCrackingMachineEnabled || GTCEu.isDataGen()) {
             LARGE_CRACKING_MACHINE = ExtendedFeaturesRegister
                     .multiblock("large_cracking_machine", CoilWorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.LargeCrackingMachine)
@@ -141,7 +140,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.SynthesisVessel || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isSynthesisVesselEnabled || GTCEu.isDataGen()) {
             SYNTHESIS_VESSEL = ExtendedFeaturesRegister
                     .multiblock("synthesis_vessel", WorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.SynthesisVessel)
@@ -183,7 +182,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.LargePyrolysisOven || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isLargePyrolysisOvenEnabled || GTCEu.isDataGen()) {
             LARGE_PYROLYSE_OVEN = ExtendedFeaturesRegister
                     .multiblock("large_pyrolysis_oven", CoilWorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.LargePyrolysisOven)
@@ -235,7 +234,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.ExpandedAssemblyLine || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isExpandedAssemblyLineEnabled || GTCEu.isDataGen()) {
             EXPANDED_ASSEMBLY_LINE = ExtendedFeaturesRegister
                     .multiblock("expanded_assembly_line", ExpandedAssemblyLine::new)
                     .rotationState(RotationState.ALL)
@@ -272,7 +271,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.RockProcessingPlant || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isRockProcessingPlantEnabled || GTCEu.isDataGen()) {
             ROCK_PROCESSING_PLANT = ExtendedFeaturesRegister
                     .multiblock("rock_processing_plant", WorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.RockProcessingPlant)
@@ -326,7 +325,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.IndustrialGreenhouse || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isIndustrialGreenhouseEnabled || GTCEu.isDataGen()) {
             INDUSTRIAL_GREENHOUSE = ExtendedFeaturesRegister
                     .multiblock("industrial_greenhouse", WorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.IndustrialGreenhouse)
@@ -375,7 +374,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.ArtificialConservatory || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isArtificialConservatoryEnabled || GTCEu.isDataGen()) {
             ARTIFICIAL_CONSERVATORY = ExtendedFeaturesRegister
                     .multiblock("advanced_conservatory", WorkableElectricMultiblockMachine::new)
                     .rotationState(RotationState.NON_Y_AXIS)
@@ -425,7 +424,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.Disassembler || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isDisassemblerEnabled || GTCEu.isDataGen()) {
             DISASSEMBLER = ExtendedFeaturesRegister
                     .multiblock("universal_disassembly_machine", WorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.UniversalDisassemblyMachine)
@@ -460,7 +459,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.LargeGasCollector || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isLargeGasCollectorEnabled || GTCEu.isDataGen()) {
             LARGE_GAS_COLLECTOR = ExtendedFeaturesRegister
                     .multiblock("large_gas_collector", WorkableElectricMultiblockMachine::new)
                     .tooltips(Tooltips.LargeGasCollector)
@@ -499,7 +498,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.MatrixDataRelay || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isMatrixDataRelayEnabled || GTCEu.isDataGen()) {
             MATRIX_DATA_RELAY = ExtendedFeaturesRegister
                     .multiblock("matrix_data_relay", MatrixDataRelay::new)
                     .tooltips(Tooltips.MatrixDataRelay)
@@ -541,7 +540,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.PowerTransformer || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isPowerTransformerEnabled || GTCEu.isDataGen()) {
             POWER_TRANSFORMER = ExtendedFeaturesRegister
                     .multiblock("power_transformer", ActiveTransformerMachine::new)
                     .rotationState(RotationState.ALL)
@@ -567,7 +566,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.Fisher || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isFisherEnabled || GTCEu.isDataGen()) {
             FISHER = ExtendedFeaturesRegister
                     .multiblock("large_fishing_tank", WorkableElectricMultiblockMachine::new)
                     .rotationState(RotationState.NON_Y_AXIS)
@@ -622,7 +621,7 @@ public class Multiblocks {
     }
 
     static {
-        if (MultiblocksConfig.DOCA || GTCEu.isDataGen()) {
+        if (MultiblocksConfig.isDOCAEnabled || GTCEu.isDataGen()) {
             DUAL_OVERSIZED_COMPUTER_ARRAY = ExtendedFeaturesRegister
                     .multiblock("dual_oversized_computer_array", DualOversizedComputationArray::new)
                     .rotationState(RotationState.NON_Y_AXIS)

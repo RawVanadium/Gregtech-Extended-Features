@@ -34,35 +34,35 @@ public class ConfigClass {
                 "Whether the Robust Alloy Materializer is Enabled",
                 "Default = True"
         })
-        public boolean RobustAlloyMaterializer = true;
+        public boolean isRobustAlloyMaterializerEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Large Cracking Machine is Enabled",
                 "Default = True"
         })
-        public boolean LargeCrackingMachine = true;
+        public boolean isLargeCrackingMachineEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Synthesis Vessel is Enabled",
                 "Default = True"
         })
-        public boolean SynthesisVessel = true;
+        public boolean isSynthesisVesselEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Large Pyrolysis Oven is Enabled",
                 "Default = True"
         })
-        public boolean LargePyrolysisOven = true;
+        public boolean isLargePyrolysisOvenEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Expanded Assembly Line is Enabled",
                 "Default = True"
         })
-        public boolean ExpandedAssemblyLine = true;
+        public boolean isExpandedAssemblyLineEnabled = true;
 
         @Configurable
         @Configurable.Comment({
@@ -70,21 +70,21 @@ public class ConfigClass {
                 "§8Tip: Controller recipe should have a large macerator, large centrifuge and large electrolyzer",
                 "Default = True"
         })
-        public boolean RockProcessingPlant = true;
+        public boolean isRockProcessingPlantEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Industrial Greenhouse is Enabled",
                 "Default = True"
         })
-        public boolean IndustrialGreenhouse = true;
+        public boolean isIndustrialGreenhouseEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Artifical Conservatory (IV Greenhouse) is Enabled",
                 "Default = True"
         })
-        public boolean ArtificialConservatory = true;
+        public boolean isArtificialConservatoryEnabled = true;
 
         @Configurable
         @Configurable.Comment({
@@ -92,14 +92,14 @@ public class ConfigClass {
                 "§cUniversal Circuits MUST be enabled",
                 "Default = True"
         })
-        public boolean Disassembler = true;
+        public boolean isDisassemblerEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Large Air Collector is Enabled",
                 "Default = True"
         })
-        public boolean LargeGasCollector = true;
+        public boolean isLargeGasCollectorEnabled = true;
 
         @Configurable
         @Configurable.Comment({
@@ -107,28 +107,28 @@ public class ConfigClass {
                 "§cRequires Wireless Optical Hatches enabled",
                 "Default = True"
         })
-        public boolean MatrixDataRelay = true;
+        public boolean isMatrixDataRelayEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Energy Distribution Center is Enabled",
                 "Default = True"
         })
-        public boolean PowerTransformer = true;
+        public boolean isPowerTransformerEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Fisher Multiblock is Enabled",
                 "Default = True"
         })
-        public boolean Fisher = true;
+        public boolean isFisherEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Dual Oversized Computation Array is Enabled",
                 "Default = True"
         })
-        public boolean DOCA = true;
+        public boolean isDOCAEnabled = true;
 
     }
 

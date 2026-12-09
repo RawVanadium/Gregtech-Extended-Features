@@ -52,19 +52,19 @@ public class LangManager {
         replace(provider, "config.extendedfeatures.option.MachinesConfig", "§7Machines");
         replace(provider, "config.extendedfeatures.option.UniversalCircuits", "§7Universal Circuits");
 
-        replace(provider, "config.extendedfeatures.option.RobustAlloyMaterializer", "§7Robust Alloy Materializer");
-        replace(provider, "config.extendedfeatures.option.LargeCrackingMachine", "§7Large Cracking Machine");
-        replace(provider, "config.extendedfeatures.option.SynthesisVessel", "§7Synthesis Vessel");
-        replace(provider, "config.extendedfeatures.option.LargePyrolysisOven", "§7Large Pyrolysis Oven");
-        replace(provider, "config.extendedfeatures.option.ExpandedAssemblyLine", "§7Expanded Assembly Line");
-        replace(provider, "config.extendedfeatures.option.RockProcessingPlant", "§7Rock Processing Plant");
-        replace(provider, "config.extendedfeatures.option.IndustrialGreenhouse", "§7Industrial Greenhouse");
-        replace(provider, "config.extendedfeatures.option.ArtificialConservatory", "§7Artificial Conservatory");
-        replace(provider, "config.extendedfeatures.option.Disassembler", "§7Universal Disassembly Machine");
-        replace(provider, "config.extendedfeatures.option.LargeGasCollector", "§7Large Gas Collector");
-        replace(provider, "config.extendedfeatures.option.MatrixDataRelay", "§7Matrix Data Relay");
-        replace(provider, "config.extendedfeatures.option.PowerTransformer", "§7Power Transformer");
-        replace(provider, "config.extendedfeatures.option.Fisher", "§7Large Fisher");
+        replace(provider, "config.extendedfeatures.option.isRobustAlloyMaterializerEnabled", "§7Robust Alloy Materializer");
+        replace(provider, "config.extendedfeatures.option.isLargeCrackingMachineEnabled", "§7Large Cracking Machine");
+        replace(provider, "config.extendedfeatures.option.isSynthesisVesselEnabled", "§7Synthesis Vessel");
+        replace(provider, "config.extendedfeatures.option.isLargePyrolysisOvenEnabled", "§7Large Pyrolysis Oven");
+        replace(provider, "config.extendedfeatures.option.isExpandedAssemblyLineEnabled", "§7Expanded Assembly Line");
+        replace(provider, "config.extendedfeatures.option.isRockProcessingPlantEnabled", "§7Rock Processing Plant");
+        replace(provider, "config.extendedfeatures.option.isIndustrialGreenhouseEnabled", "§7Industrial Greenhouse");
+        replace(provider, "config.extendedfeatures.option.isArtificialConservatoryEnabled", "§7Artificial Conservatory");
+        replace(provider, "config.extendedfeatures.option.isDisassemblerEnabled", "§7Universal Disassembly Machine");
+        replace(provider, "config.extendedfeatures.option.isLargeGasCollectorEnabled", "§7Large Gas Collector");
+        replace(provider, "config.extendedfeatures.option.isMatrixDataRelayEnabled", "§7Matrix Data Relay");
+        replace(provider, "config.extendedfeatures.option.isPowerTransformerEnabled", "§7Power Transformer");
+        replace(provider, "config.extendedfeatures.option.isFisherEnabled", "§7Large Fisher");
 
         replace(provider, "config.extendedfeatures.option.DataHatchLinkingBehavior", "§7Restrict Data Hatch Linking Behavior");
         replace(provider, "config.extendedfeatures.option.ExpandedDataAccessHatches", "§7Expanded Data Access Hatches");
