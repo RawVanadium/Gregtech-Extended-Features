@@ -1,4 +1,4 @@
-package com.extendedfeatures.client.integration;
+package com.extendedfeatures.client.integration.gtceuterminals;
 
 import com.extendedfeatures.gtef.misc.ExtendedAbilities;
 import com.gtceuterminal.api.TerminalAPI;

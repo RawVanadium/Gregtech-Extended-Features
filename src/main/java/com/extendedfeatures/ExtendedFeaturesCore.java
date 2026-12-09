@@ -1,6 +1,6 @@
 package com.extendedfeatures;
 
-import com.extendedfeatures.client.integration.GTCEuTerminalsPlugin;
+import com.extendedfeatures.client.integration.gtceuterminals.GTCEuTerminalsPlugin;
 import com.extendedfeatures.client.ClientRenders;
 import com.extendedfeatures.gtef.electric.MultiParts;
 import com.extendedfeatures.gtef.misc.RecipeTypes;
