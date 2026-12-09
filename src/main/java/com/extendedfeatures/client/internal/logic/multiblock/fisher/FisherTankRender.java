@@ -179,7 +179,7 @@ public class FisherTankRender extends DynamicRender<IWorkableMultiController, Fi
         } catch (Exception ex) {
             if (!warned) {
                 warned = true;
-                ExtendedFeaturesCore.LOGGER.error("FisherTankRender failed", ex);
+                ExtendedFeaturesCore.EFLogger.error("FisherTankRender failed", ex);
             }
         }
     }

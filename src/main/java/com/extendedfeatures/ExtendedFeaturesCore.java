@@ -41,7 +41,7 @@ import java.util.List;
 public class ExtendedFeaturesCore {
 
     public static final String MOD_ID = "extendedfeatures";
-    public static final Logger LOGGER = LogManager.getLogger();
+    public static final Logger EFLogger = LogManager.getLogger();
     public static final GTRegistrate ExtendedFeaturesRegister = GTRegistrate.create(ExtendedFeaturesCore.MOD_ID);
 
     public ExtendedFeaturesCore() {
@@ -86,14 +86,14 @@ public class ExtendedFeaturesCore {
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
-        event.enqueueWork(() -> LOGGER.info("Hello from FMLCommonSetupEvent!"));
+        event.enqueueWork(() -> EFLogger.info("Hello from FMLCommonSetupEvent!"));
         if ((ModList.get().isLoaded("gtceuterminal")) && ConfigClass.INSTANCE.MachinesConfig.WirelessOpticalHatches != false)  {
             GTCEuTerminalsPlugin.init();
         }
     }
 
     private void clientSetup(final FMLClientSetupEvent event) {
-        LOGGER.info("If you see this, congrats, the addon has been loaded!");
+        EFLogger.info("If you see this, congrats, the addon has been loaded!");
     }
 
     private void registerRecipeTypes(GTCEuAPI.RegisterEvent<ResourceLocation, GTRecipeType> event) {
