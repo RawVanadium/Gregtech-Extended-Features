@@ -9,7 +9,7 @@ import com.extendedfeatures.client.internal.visual.linking.ParticleAnimator;
 import com.extendedfeatures.client.internal.visual.linking.ParticleRenderer;
 import com.extendedfeatures.client.internal.visual.network.RelayStatePacket;
 import com.extendedfeatures.client.internal.visual.range.RangePackets;
-import com.extendedfeatures.gtef.misc.ConfigClass;
+import com.extendedfeatures.client.misc.ConfigClass;
 
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.capability.recipe.FluidRecipeCapability;

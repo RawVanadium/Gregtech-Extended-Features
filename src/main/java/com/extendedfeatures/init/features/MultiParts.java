@@ -1,13 +1,13 @@
-package com.extendedfeatures.gtef.electric;
+package com.extendedfeatures.init.features;
 
 import com.extendedfeatures.CreativeTabs;
 import com.extendedfeatures.ExtendedFeaturesCore;
 import com.extendedfeatures.client.internal.logic.machine.ConfigurableCleanroomHatch;
 import com.extendedfeatures.client.internal.logic.machine.ExpandedDataAccessHatch;
 import com.extendedfeatures.client.internal.logic.machine.WirelessOpticalHatch;
-import com.extendedfeatures.gtef.misc.ExtendedAbilities;
+import com.extendedfeatures.client.misc.ExtendedAbilities;
 
-import com.extendedfeatures.gtef.misc.ExtendedMachineModels;
+import com.extendedfeatures.client.misc.ExtendedMachineModels;
 import com.gregtechceu.gtceu.GTCEu;
 import com.gregtechceu.gtceu.api.data.RotationState;
 import com.gregtechceu.gtceu.api.machine.MachineDefinition;
@@ -18,7 +18,7 @@ import com.gregtechceu.gtceu.api.registry.registrate.MachineBuilder;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 
-import static com.extendedfeatures.gtef.misc.MachineRegistry.*;
+import static com.extendedfeatures.client.misc.MachineRegistry.*;
 import static com.extendedfeatures.ExtendedFeaturesCore.ExtendedFeaturesRegister;
 
 import static com.gregtechceu.gtceu.api.GTValues.*;

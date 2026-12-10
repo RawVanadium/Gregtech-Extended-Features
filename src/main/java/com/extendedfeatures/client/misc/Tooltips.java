@@ -1,4 +1,4 @@
-package com.extendedfeatures.gtef.misc;
+package com.extendedfeatures.client.misc;
 
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;

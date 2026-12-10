@@ -1,7 +1,7 @@
 package com.extendedfeatures.client.internal.logic.multiblock.disassembler;
 
-import com.extendedfeatures.gtef.misc.ConfigClass;
-import com.extendedfeatures.gtef.misc.UniversalCircuits;
+import com.extendedfeatures.client.misc.ConfigClass;
+import com.extendedfeatures.init.features.UniversalCircuits;
 
 import com.gregtechceu.gtceu.api.*;
 import com.gregtechceu.gtceu.api.capability.recipe.ItemRecipeCapability;

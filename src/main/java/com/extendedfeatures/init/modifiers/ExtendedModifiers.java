@@ -1,4 +1,4 @@
-package com.extendedfeatures.gtef.modifiers;
+package com.extendedfeatures.init.modifiers;
 
 import com.gregtechceu.gtceu.api.machine.MetaMachine;
 import com.gregtechceu.gtceu.api.machine.feature.IRecipeLogicMachine;
@@ -32,10 +32,12 @@ public class ExtendedModifiers {
                                                     int parallelsPerCycle,
                                                     double durationPerExtra) {
         return (MetaMachine machine, GTRecipe recipe) -> {
+
             if (!(machine instanceof IRecipeLogicMachine repLogMac)) return ModifierFunction.IDENTITY;
             int cycles = repLogMac.getRecipeLogic().getConsecutiveRecipes();
             int target = Math.min(baseParallels, maxParallels + parallelsPerCycle * cycles);
             int achievable = ParallelLogic.getParallelAmountWithoutEU(machine, recipe, target);
+
             if (achievable <= 1) return ModifierFunction.IDENTITY;
             double durationMult = 1.0 + durationPerExtra * (achievable - 1);
             return ModifierFunction.builder()

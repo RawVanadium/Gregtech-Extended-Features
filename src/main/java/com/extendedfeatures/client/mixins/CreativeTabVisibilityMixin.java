@@ -1,4 +1,4 @@
-package com.extendedfeatures.client.internal.mixins;
+package com.extendedfeatures.client.mixins;
 
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraftforge.common.CreativeModeTabRegistry;

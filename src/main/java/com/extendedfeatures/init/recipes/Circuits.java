@@ -1,6 +1,6 @@
-package com.extendedfeatures.gtef.recipes;
+package com.extendedfeatures.init.recipes;
 
-import com.extendedfeatures.gtef.misc.UniversalCircuits;
+import com.extendedfeatures.init.features.UniversalCircuits;
 import com.gregtechceu.gtceu.api.GTCEuAPI;
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.data.recipe.CustomTags;
@@ -13,7 +13,7 @@ import java.util.function.Consumer;
 
 import static com.gregtechceu.gtceu.common.data.GTRecipeTypes.ASSEMBLER_RECIPES;
 
-public class Universal {
+public class Circuits {
 
     public static void init(Consumer<FinishedRecipe> provider) {
 

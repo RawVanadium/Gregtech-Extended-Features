@@ -1,4 +1,4 @@
-package com.extendedfeatures.gtef.misc;
+package com.extendedfeatures.client.misc;
 
 import com.gregtechceu.gtceu.api.machine.MachineDefinition;
 import com.gregtechceu.gtceu.api.machine.MultiblockMachineDefinition;

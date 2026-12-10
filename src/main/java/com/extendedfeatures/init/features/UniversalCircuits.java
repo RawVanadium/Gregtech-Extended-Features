@@ -1,7 +1,8 @@
-package com.extendedfeatures.gtef.misc;
+package com.extendedfeatures.init.features;
 
 import com.extendedfeatures.CreativeTabs;
 
+import com.extendedfeatures.client.misc.ConfigClass;
 import com.gregtechceu.gtceu.GTCEu;
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.data.recipe.CustomTags;

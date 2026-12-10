@@ -1,4 +1,4 @@
-package com.extendedfeatures.gtef.misc;
+package com.extendedfeatures.client.misc;
 
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.machine.feature.multiblock.IMultiController;

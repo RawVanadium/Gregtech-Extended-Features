@@ -1,10 +1,10 @@
-package com.extendedfeatures.gtef.electric;
+package com.extendedfeatures.init.features;
 
 import com.extendedfeatures.CreativeTabs;
 import com.extendedfeatures.ExtendedFeaturesCore;
 import com.extendedfeatures.client.internal.logic.multiblock.DualOversizedComputationArray;
 import com.extendedfeatures.client.internal.logic.multiblock.fisher.FisherRenderer;
-import com.extendedfeatures.gtef.misc.*;
+import com.extendedfeatures.client.misc.*;
 import com.extendedfeatures.client.internal.logic.multiblock.ExpandedAssemblyLine;
 import com.extendedfeatures.client.internal.logic.multiblock.MatrixDataRelay;
 
@@ -26,7 +26,7 @@ import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 
 import static com.extendedfeatures.ExtendedFeaturesCore.ExtendedFeaturesRegister;
-import static com.extendedfeatures.gtef.misc.MachineRegistry.*;
+import static com.extendedfeatures.client.misc.MachineRegistry.*;
 
 import static com.gregtechceu.gtceu.api.data.tag.TagPrefix.dustTiny;
 import static com.gregtechceu.gtceu.api.pattern.Predicates.*;

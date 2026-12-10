@@ -1,6 +1,6 @@
-package com.extendedfeatures.gtef.recipes;
+package com.extendedfeatures.init.recipes;
 
-import com.extendedfeatures.gtef.misc.MachineRegistry;
+import com.extendedfeatures.client.misc.MachineRegistry;
 
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
@@ -12,8 +12,8 @@ import net.minecraft.world.item.Items;
 
 import java.util.function.Consumer;
 
-import static com.extendedfeatures.gtef.misc.FormatUtil.*;
-import static com.extendedfeatures.gtef.misc.RecipeTypes.FISHER;
+import static com.extendedfeatures.client.misc.FormatUtil.*;
+import static com.extendedfeatures.client.misc.RecipeTypes.FISHER;
 
 public class Fisher {
 

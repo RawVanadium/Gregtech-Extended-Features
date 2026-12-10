@@ -1,6 +1,6 @@
-package com.extendedfeatures.gtef.recipes;
+package com.extendedfeatures.init.recipes;
 
-import com.extendedfeatures.gtef.misc.MachineRegistry;
+import com.extendedfeatures.client.misc.MachineRegistry;
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.data.chemical.material.stack.MaterialEntry;
 import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
@@ -15,7 +15,7 @@ import net.minecraft.world.level.Level;
 
 import java.util.function.Consumer;
 
-import static com.extendedfeatures.gtef.misc.RecipeTypes.*;
+import static com.extendedfeatures.client.misc.RecipeTypes.*;
 import static com.gregtechceu.gtceu.api.GTValues.*;
 
 public class GasCollector {

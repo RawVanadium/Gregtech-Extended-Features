@@ -1,6 +1,6 @@
 package com.extendedfeatures.client.integration.terminals;
 
-import com.extendedfeatures.gtef.misc.ExtendedAbilities;
+import com.extendedfeatures.client.misc.ExtendedAbilities;
 import com.gtceuterminal.api.TerminalAPI;
 import com.gtceuterminal.common.config.ComponentEntry;
 import com.gtceuterminal.common.multiblock.ComponentGroup;

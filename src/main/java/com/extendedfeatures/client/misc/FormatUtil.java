@@ -1,4 +1,4 @@
-package com.extendedfeatures.gtef.misc;
+package com.extendedfeatures.client.misc;
 
 import net.minecraft.util.valueproviders.UniformInt;
 

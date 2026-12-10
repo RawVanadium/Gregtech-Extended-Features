@@ -1,4 +1,4 @@
-package com.extendedfeatures.gtef.misc;
+package com.extendedfeatures.client.misc;
 
 import com.extendedfeatures.ExtendedFeaturesCore;
 import com.gregtechceu.gtceu.api.registry.registrate.MachineBuilder;
@@ -9,6 +9,7 @@ import net.minecraft.resources.ResourceLocation;
 import static com.gregtechceu.gtceu.api.machine.property.GTMachineModelProperties.*;
 
 // Credits to puff_official
+// tbh this only serves for CCMHatch tape
 public class ExtendedMachineModels {
 
     public static final ResourceLocation CCMHATCH_TAPED_OVERLAY = ExtendedFeaturesCore.id(

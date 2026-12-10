@@ -1,7 +1,7 @@
 package com.extendedfeatures;
 
-import com.extendedfeatures.gtef.misc.LangManager;
-import com.extendedfeatures.gtef.recipes.*;
+import com.extendedfeatures.client.misc.LangManager;
+import com.extendedfeatures.init.recipes.*;
 
 import com.gregtechceu.gtceu.api.addon.GTAddon;
 import com.gregtechceu.gtceu.api.addon.IGTAddon;
