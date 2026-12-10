@@ -49,7 +49,7 @@ public class ExtendedFeaturesCore {
         ConfigClass.init();
 
         if (FMLEnvironment.dist == Dist.CLIENT) {
-            ClientRenders.init();
+            DynamicRenderManager.register(ExtendedFeaturesCore.id("region_block"), FisherTankRender.TYPE);
         }
 
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
