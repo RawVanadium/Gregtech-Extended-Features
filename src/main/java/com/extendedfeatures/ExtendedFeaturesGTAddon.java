@@ -42,7 +42,7 @@ public class ExtendedFeaturesGTAddon implements IGTAddon {
         GasCollector.init(provider);
         RockProcessing.init(provider);
         Fisher.init(provider);
-        Universal.init(provider);
+        Circuits.init(provider);
     }
 
 }

@@ -555,7 +555,7 @@ public class MatrixDataRelay extends DataBankMachine implements IInteractedMachi
     }
 
     private boolean validTarget(DataAccessHatchMachine dataHatch) {
-        if (!ConfigClass.INSTANCE.DataHatchLinkingBehavior) return true;
+        if (!ConfigClass.INSTANCE.isDataHatchLinkingBehaviorEnabled) return true;
         return ((IMultiPart) dataHatch).getControllers().stream()
                 .anyMatch(controller -> controller instanceof MatrixDataRelay);
     }

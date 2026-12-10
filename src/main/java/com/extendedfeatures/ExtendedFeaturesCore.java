@@ -88,7 +88,7 @@ public class ExtendedFeaturesCore {
 
     private void commonSetup(final FMLCommonSetupEvent event) {
         event.enqueueWork(() -> EFLogger.info("Hello from FMLCommonSetupEvent!"));
-        if ((ModList.get().isLoaded("gtceuterminal")) && ConfigClass.INSTANCE.MachinesConfig.WirelessOpticalHatches != false)  {
+        if ((ModList.get().isLoaded("gtceuterminal")) && ConfigClass.INSTANCE.MachinesConfig.areWirelessOpticalHatchesEnabled != false)  {
             GTCEuTerminalsPlugin.init();
         }
     }

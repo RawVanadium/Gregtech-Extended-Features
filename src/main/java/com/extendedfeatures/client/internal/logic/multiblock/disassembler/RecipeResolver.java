@@ -51,7 +51,7 @@ public class RecipeResolver {
     private static Map<TagKey<Item>, ItemStack> buildCircuitTagMap() {
         Map<TagKey<Item>, ItemStack> map = new HashMap<>();
 
-        if (!ConfigClass.INSTANCE.UniversalCircuits) {
+        if (!ConfigClass.INSTANCE.areUniversalCircuitsEnabled) {
             return Map.of();
         }
 

@@ -1,6 +1,6 @@
-package com.extendedfeatures.gtef.recipes;
+package com.extendedfeatures.init.recipes;
 
-import com.extendedfeatures.gtef.misc.MachineRegistry;
+import com.extendedfeatures.client.misc.MachineRegistry;
 import com.gregtechceu.gtceu.api.GTValues;
 import com.gregtechceu.gtceu.api.data.chemical.ChemicalHelper;
 import com.gregtechceu.gtceu.api.data.tag.TagPrefix;
@@ -12,7 +12,7 @@ import net.minecraft.world.level.block.Blocks;
 
 import java.util.function.Consumer;
 
-import static com.extendedfeatures.gtef.misc.RecipeTypes.ROCK_PROCESSING;
+import static com.extendedfeatures.client.misc.RecipeTypes.ROCK_PROCESSING;
 
 public class RockProcessing {
 

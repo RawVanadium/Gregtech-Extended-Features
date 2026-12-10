@@ -32,7 +32,7 @@ public class MultiParts {
     }
 
     static {
-        if (MachineConfig.CCMHatch || GTCEu.isDataGen()) {
+        if (MachineConfig.isCCMHatchEnabled || GTCEu.isDataGen()) {
             CONFIGURABLE_CLEANING_MAINTENANCE_HATCH = ExtendedFeaturesRegister
                     .machine("configurable_cleaning_maintenance_hatch", (holder) -> new ConfigurableCleanroomHatch(holder, CleanroomType.CLEANROOM))
                     .tooltips(
@@ -58,7 +58,7 @@ public class MultiParts {
     }
 
     static {
-        if (MachineConfig.ExpandedDataAccessHatches || GTCEu.isDataGen()) {
+        if (MachineConfig.areExpandedDataAccessHatchesEnabled || GTCEu.isDataGen()) {
             ZPM_DATA_ACCESS_HATCH = ExtendedFeaturesRegister
                     .machine("zpm_data_access_hatch", (holder) -> new ExpandedDataAccessHatch(holder, ZPM, false) {
                                 @Override
@@ -118,7 +118,7 @@ public class MultiParts {
     }
 
     static {
-        if (MachineConfig.WirelessOpticalHatches || GTCEu.isDataGen()) {
+        if (MachineConfig.areWirelessOpticalHatchesEnabled || GTCEu.isDataGen()) {
             LUV_WIRELESS_TRANSMISSOR = registerHatch("luv_wireless_data_transmissor", "LuV Wireless Optical Transmissor", LuV, true)
                     .tooltips(
                             Component.translatable("extendedfeatures.machine.wireless_optical_hatch.tooltip.range", 16),

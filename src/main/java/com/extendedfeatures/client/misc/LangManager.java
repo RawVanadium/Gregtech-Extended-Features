@@ -50,7 +50,8 @@ public class LangManager {
 
         replace(provider, "config.extendedfeatures.option.MultiblocksConfig", "§7Multiblocks");
         replace(provider, "config.extendedfeatures.option.MachinesConfig", "§7Machines");
-        replace(provider, "config.extendedfeatures.option.UniversalCircuits", "§7Universal Circuits");
+
+        replace(provider, "config.extendedfeatures.option.areUniversalCircuitsEnabled", "§7Universal Circuits");
 
         replace(provider, "config.extendedfeatures.option.isRobustAlloyMaterializerEnabled", "§7Robust Alloy Materializer");
         replace(provider, "config.extendedfeatures.option.isLargeCrackingMachineEnabled", "§7Large Cracking Machine");
@@ -66,10 +67,10 @@ public class LangManager {
         replace(provider, "config.extendedfeatures.option.isPowerTransformerEnabled", "§7Power Transformer");
         replace(provider, "config.extendedfeatures.option.isFisherEnabled", "§7Large Fisher");
 
-        replace(provider, "config.extendedfeatures.option.DataHatchLinkingBehavior", "§7Restrict Data Hatch Linking Behavior");
-        replace(provider, "config.extendedfeatures.option.ExpandedDataAccessHatches", "§7Expanded Data Access Hatches");
-        replace(provider, "config.extendedfeatures.option.WirelessOpticalHatches", "§7Wireless Optical Tranmisssors/Receptors");
-        replace(provider, "config.extendedfeatures.option.CCMHatch", "§7Configurable Cleaning Maintenance Hatch");
+        replace(provider, "config.extendedfeatures.option.isDataHatchLinkingBehaviorEnabled", "§7Restrict Data Hatch Linking Behavior");
+        replace(provider, "config.extendedfeatures.option.areExpandedDataAccessHatchesEnabled", "§7Expanded Data Access Hatches");
+        replace(provider, "config.extendedfeatures.option.areWirelessOpticalHatchesEnabled", "§7Wireless Optical Tranmisssors/Receptors");
+        replace(provider, "config.extendedfeatures.option.isCCMHatchEnabled", "§7Configurable Cleaning Maintenance Hatch");
 
         // Matrix Data Relay screen
         replace(provider, "gui.extendedfeatures.matrix_relay.show_range", "Show Max Distance:");

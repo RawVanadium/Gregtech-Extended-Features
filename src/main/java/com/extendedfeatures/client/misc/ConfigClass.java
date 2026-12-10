@@ -139,27 +139,27 @@ public class ConfigClass {
                 "Whether the Expanded Data Access Hatches are Enabled",
                 "Default = True"
         })
-        public boolean ExpandedDataAccessHatches = true;
+        public boolean areExpandedDataAccessHatchesEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Wireless Optical Hatches are Enabled",
                 "Default = True"
         })
-        public boolean WirelessOpticalHatches = true;
+        public boolean areWirelessOpticalHatchesEnabled = true;
 
         @Configurable
         @Configurable.Comment({
                 "Whether the Configurable Cleaning Maintenance Hatch is Enabled",
                 "Default = True"
         })
-        public boolean CCMHatch = true;
+        public boolean isCCMHatchEnabled = true;
 
     }
 
     @Configurable
     @Configurable.Comment({ "Whether the Universal Circuits are Enabled" })
-    public boolean UniversalCircuits = true;
+    public boolean areUniversalCircuitsEnabled = true;
 
     @Configurable
     @Configurable.Comment({
@@ -167,6 +167,6 @@ public class ConfigClass {
             "If false, the linking behavior is reverted to connect to all and any Data Access Hatch in range (e.g. Data Banks & Variants)",
             "Default = True"
     })
-    public boolean DataHatchLinkingBehavior = true;
+    public boolean isDataHatchLinkingBehaviorEnabled = true;
 
 }
